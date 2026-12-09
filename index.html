@@ -5,10 +5,11 @@
     <meta name="viewport"
     content="width=device-width,initial-scale=1">
     <title>Atelier Copeau,menuiserie sur mesure</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-    <p> Atelier Copeau</p>
+    <p class="brand">Atelier Copeau</p>
     <nav>
       <a
 href="#services">Services</a>
@@ -17,12 +18,13 @@ href="#services">Services</a>
      href="#contact">Contact</a>
       </nav>
     </header>
+
      
     <main>
-        <section>
+        <section class="hero">
             <h1>Des meubles sur mesure,fabriqués à la main</h1>
             <p>Menuiserie artisanale depuis 1987.Du premier croquis à la pose, tout sort de notre atelier.</p>
-            <a href="#contact">Demander un devis</a>
+            <a class="button" href="#contact">Demander un devis</a>
             <img
           src="images/atelier.jpg"
           alt="L'établi de l'atelier, couvert de copeaux de chene">
@@ -30,20 +32,23 @@ href="#services">Services</a>
 
           <section id="services">
             <h2>Nos services</h2>
-            <article>
+            <div class="cards">
+            <article class="card">
                 <h3>Cuisines</h3>
                 <p>Des cuisines dessinées pour votre pièce, au centimètre près</p>
             </article>
 
-            <article>
+            <article class="card">
                 <h3>Rangements</h3>
                 <p>Biliothèques, dressing et placard sous pente</p>
              </article>
-             <article>
+             <article class="card">
                 <h3>Escaliers</h3>
                 <p>Création et rénovation, en chene,en hetre ou en frene</p>
 
                 </article>
+                </div>
+
                 </section>
 
                 <section id="prix">
@@ -61,7 +66,7 @@ href="#services">Services</a>
 
                 <footer>
                     <p> 2026 Atelier Copeau . Site d'exercice, entreprise fictive</p>
-                    
+
                 </footer>
 
 

@@ -119,3 +119,28 @@ padding: 1rem 1.25rem;
 .card h3 {
   font-size: 1.5rem;
 }
+
+#calculator {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 420px;
+  background: white;
+  border: 1px solid #e2d8c8;
+  border-radius: 0.75rem;
+  padding: 1.75rem;
+}
+
+#calculator select,
+#calculator input[type="number"] {
+  font: inherit;
+  padding: 0.5rem;
+  border: 1px solid #c9b79c;
+  border-radius: 0.5rem;
+}
+
+#total {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--wood-dark);
+}
+

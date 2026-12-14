@@ -6,6 +6,7 @@
     content="width=device-width,initial-scale=1">
     <title>Atelier Copeau,menuiserie sur mesure</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 <header>
@@ -53,7 +54,24 @@ href="#services">Services</a>
 
                 <section id="prix">
                 <h2>Estimer un prix</h2>
-                <p>Le calculateur arrive au jour 3.</p>
+                <form id="calculator">
+  <label for="wood">Essence de bois</label>
+  <select id="wood">
+    <option value="pine">Pin · 95 €/m²</option>
+    <option value="oak">Chêne · 180 €/m²</option>
+    <option value="walnut">Noyer · 240 €/m²</option>
+  </select>
+
+  <label for="surface">Surface en m²</label>
+  <input id="surface" type="number" min="0" step="0.5" value="2">
+
+  <label>
+    <input id="installation" type="checkbox">
+    Avec la pose (+40 €/m²)
+  </label>
+
+  <p>Estimation : <output id="total"></output></p>
+</form>
                 </section>
 
                 <section id="contact">
@@ -71,17 +89,6 @@ href="#services">Services</a>
 
 
 
-
-
-
-
-
-
-         
-
-
-
-    
 
 </body>
 </html>

@@ -188,3 +188,37 @@ padding: 1rem 1.25rem;
   color: white;
   font-weight: bold;
 }
+
+/* Thème sombre : appliqué automatiquement si l'appareil est réglé en mode sombre */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --wood: #e0a86e;
+    --wood-dark: #f0c99a;
+    --ink: #ede3d3;
+  }
+
+  body {
+    background: #1f1813;
+  }
+
+  header,
+  .card,
+  #calculator {
+    background: #2c231c;
+    border-color: #4a3b2e;
+  }
+
+  .button {
+    background: #a8682f;
+  }
+
+  .button:hover {
+    background: #7a4a21;
+  }
+
+  .filtres button[aria-pressed="true"] {
+    background: #e0a86e;
+    color: #1f1813;
+  }
+}

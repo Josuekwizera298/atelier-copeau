@@ -5,6 +5,7 @@
     <meta name="viewport"
     content="width=device-width,initial-scale=1">
     <title>Atelier Copeau,menuiserie sur mesure</title>
+    <meta name="description" content="Atelier Copeau fabrique des cuisines, des rangements et des escaliers sur mesure. Estimez votre projet en ligne.">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
@@ -28,7 +29,7 @@ href="#services">Services</a>
             <a class="button" href="#contact">Demander un devis</a>
             <img
           src="images/atelier.jpg"
-          alt="L'établi de l'atelier, couvert de copeaux de chene">
+          alt="L'établi de l'atelier, couvert de copeaux de chêne">
           </section>
 
           <section id="services">
@@ -76,7 +77,19 @@ href="#services">Services</a>
 
                 <section id="contact">
                     <h2>Nous contacter</h2>
-                    <p>Le formulaire arrive au jour 4.</p>
+                    <form id="contact-form">
+  <label for="name">Votre nom</label>
+  <input id="name" name="name" type="text" required>
+
+  <label for="email">Votre e-mail</label>
+  <input id="email" name="email" type="email" required>
+
+  <label for="message">Votre projet</label>
+  <textarea id="message" name="message" rows="5" required></textarea>
+
+  <button type="submit">Envoyer</button>
+</form>
+<p id="confirmation" hidden></p>
 
                  
                 </section>

@@ -50,3 +50,25 @@ contactForm.addEventListener("submit", function (event) {
   confirmation.hidden = false;
   contactForm.reset();
 });
+
+const boutons = document.querySelectorAll("#realisations button");
+const realisations = document.querySelectorAll("#realisations article");
+
+for (const bouton of boutons) {
+  bouton.addEventListener("click", function () {
+    const filtre = bouton.dataset.filtre;
+
+    for (const autreBouton of boutons) {
+      autreBouton.setAttribute("aria-pressed", "false");
+    }
+    bouton.setAttribute("aria-pressed", "true");
+
+    for (const realisation of realisations) {
+      if (filtre === "tous" || realisation.dataset.categorie === filtre) {
+        realisation.hidden = false;
+      } else {
+        realisation.hidden = true;
+      }
+    }
+  });
+}

@@ -39,3 +39,14 @@ function update() {
 document.querySelector("#calculator").addEventListener("input", update);
 update();
 
+const contactForm = document.querySelector("#contact-form");
+const confirmation = document.querySelector("#confirmation");
+
+contactForm.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const name = document.querySelector("#name").value;
+  confirmation.textContent = `Merci ${name}. Site d'exercice : votre message n'a pas été envoyé.`;
+  confirmation.hidden = false;
+  contactForm.reset();
+});

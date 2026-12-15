@@ -170,3 +170,21 @@ padding: 1rem 1.25rem;
   font-weight: bold;
 }
 
+.filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filtres button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filtres button[aria-pressed="true"] {
+  background: #5a3e2b;
+  color: white;
+  font-weight: bold;
+}
